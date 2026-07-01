@@ -1,0 +1,832 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>首页</title>
+    
+    <link rel="stylesheet" type="text/css" href="./css/base.css" />
+    <link rel="stylesheet" type="text/css" href="./css/swiper-bundle.min.css" />
+    <link rel="stylesheet" type="text/css" href="./css/style.css" />
+  </head>
+  <body class="page-index">
+    <div class="page-shell flex-col">
+      <div class="topbar flex-row">
+        <img
+          class="topbar-home-icon"
+          referrerpolicy="no-referrer"
+          src="./images/index/index-topbar-home-icon.png"
+        />
+        <span class="topbar-home-text">首页</span>
+        <img
+          class="topbar-divider"
+          referrerpolicy="no-referrer"
+          src="./images/index/index-topbar-divider.png"
+        />
+        <div class="topbar-city-select">
+          <button class="topbar-city-trigger flex-row" type="button" aria-expanded="false">
+            <span class="topbar-city-text">合肥市</span>
+            <img
+              class="topbar-city-arrow"
+              referrerpolicy="no-referrer"
+              src="./images/index/index-topbar-city-arrow.png"
+            />
+          </button>
+          <div class="topbar-city-dropdown">
+            <button class="topbar-city-option" type="button">合肥市</button>
+            <button class="topbar-city-option" type="button">芜湖市</button>
+            <button class="topbar-city-option" type="button">蚌埠市</button>
+            <button class="topbar-city-option" type="button">阜阳市</button>
+            <button class="topbar-city-option" type="button">安庆市</button>
+          </div>
+        </div>
+        <span class="topbar-date-text">2026年05月18日</span>
+        <span class="topbar-weekday-text">周一</span>
+        <span class="topbar-welcome-text">欢迎访问安徽省供货商协会</span>
+      </div>
+      <div class="home-main flex-col">
+        <div class="hero-banner flex-col">
+          <img
+            class="hero-logo"
+            referrerpolicy="no-referrer"
+            src="./images/index/index-hero-logo.png"
+          />
+          <div class="hero-search-bar flex-row">
+            <span class="hero-search-placeholder">请输入关键字</span>
+            <img
+              class="hero-search-button"
+              referrerpolicy="no-referrer"
+              src="./images/index/index-hero-search-button.png"
+            />
+          </div>
+        </div>
+        <nav class="primary-nav flex-row" aria-label="主导航">
+          <a
+            class="primary-nav-item primary-nav-item-active flex-col justify-end"
+            href="./index.html"
+            aria-current="page"
+          >
+            <span class="primary-nav-home-text">网站首页</span>
+            <span class="content-box-14 flex-col"></span>
+          </a>
+          <a class="primary-nav-item" href="./about.html"><span class="primary-nav-home-text">协会概况</span></a>
+          <a class="primary-nav-item" href="./party.html"><span class="primary-nav-home-text">协会党建</span></a>
+          <a class="primary-nav-item" href="./policy.html"><span class="primary-nav-home-text">政策法规</span></a>
+          <a class="primary-nav-item" href="./rules.html"><span class="primary-nav-home-text">协会制度</span></a>
+          <a class="primary-nav-item" href="./members.html"><span class="primary-nav-home-text">会员管理</span></a>
+          <a class="primary-nav-item" href="./news.html"><span class="primary-nav-home-text">协会动态</span></a>
+          <a class="primary-nav-item" href="./supply.html"><span class="primary-nav-home-text">供需信息</span></a>
+          <a class="primary-nav-item" href="./showcase.html"><span class="primary-nav-home-text">会员展示</span></a>
+          <a class="primary-nav-item" href="./contact.html"><span class="primary-nav-home-text">联系我们</span></a>
+        </nav>
+        <div class="notice-ticker flex-row">
+          <div class="notice-tag flex-col">
+            <span class="notice-tag-text">通知</span>
+          </div>
+          <a class="notice-ticker-text" href="./news-detail.html">
+            外交部：中方欢迎特朗普总统对中国进行国事访问</a>
+          <span class="notice-ticker-date">2026-05-20</span>
+          <button
+            class="notice-switch-button"
+            type="button"
+            data-notice-tab="prev"
+            data-enabled="true"
+            aria-label="切换上一条通知"
+          ></button>
+          <button
+            class="notice-switch-button"
+            type="button"
+            data-notice-tab="next"
+            data-enabled="false"
+            aria-label="切换下一条通知"
+          ></button>
+        </div>
+        <div class="banner-carousel flex-col">
+          <div class="swiper banner-swiper">
+            <div class="swiper-wrapper">
+              <div
+              class="swiper-slide banner-slide"
+              data-title="外交部：中方欢迎特朗普总统对中国进行国事访问"
+              data-link="./news-detail.html"
+            >
+              <img
+                class="banner-slide-image"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-hero-banner-bg.png"
+                alt="协会动态轮播图1"
+              />
+            </div>
+              <div
+              class="swiper-slide banner-slide"
+              data-title="广西5.2级地震已致3死2失联"
+              data-link="./news-detail.html"
+            >
+              <img
+                class="banner-slide-image"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-image-36.png"
+                alt="协会动态轮播图2"
+              />
+            </div>
+              <div
+              class="swiper-slide banner-slide"
+              data-title="从过去探索未来 共同关注行业前沿与协会资讯"
+              data-link="./news-detail.html"
+            >
+              <img
+                class="banner-slide-image"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-section-14-bg.png"
+                alt="协会动态轮播图3"
+              />
+            </div>
+            </div>
+          </div>
+          <div class="banner-carousel-overlay banner-carousel-caption flex-row">
+            <div class="banner-carousel-tag flex-col">
+              <span class="banner-carousel-tag-text">动态</span>
+            </div>
+            <a class="banner-carousel-title" href="./news-detail.html">
+              外交部：中方欢迎特朗普总统对中国进行国事访问</a>
+            <div class="banner-carousel-count">
+              <span class="banner-carousel-current">1</span>
+              <span class="banner-carousel-total">/3</span>
+            </div>
+          </div>
+        </div>
+        <div class="feature-card-list flex-row justify-between">
+          <a class="feature-card flex-col" href="./news-detail.html">
+            <div class="feature-card-head flex-row justify-between">
+              <span class="feature-card-index">01</span>
+              <span class="feature-card-title">广西5.2级地震已致3死2失联</span>
+            </div>
+            <div class="feature-card-body flex-col justify-between">
+              <span class="feature-card-desc">
+                据中国地震台网正式测定，5月18日10时31分在广西柳州市柳南区发生5.2级地震，震源深度8公里。</span>
+              <span class="feature-card-date">2026-05-18</span>
+            </div>
+          </a>
+          <a class="feature-card flex-col" href="./news-detail.html">
+            <div class="feature-card-head flex-row justify-between">
+              <span class="feature-card-index">02</span>
+              <span class="feature-card-title">从过去探索未来</span>
+            </div>
+            <div class="feature-card-body flex-col justify-between">
+              <span class="feature-card-desc">
+                2017年11月8日，美国总统特朗普首次访华，国家主席习近平在故宫向他介绍了中国悠久历史与文化传承。</span>
+              <span class="feature-card-date">2026-05-18</span>
+            </div>
+          </a>
+          <a class="feature-card flex-col" href="./news-detail.html">
+            <div class="feature-card-head flex-row justify-between">
+              <span class="feature-card-index">03</span>
+              <span class="feature-card-title">从“被太空踩一脚”到“感觉良好”</span>
+            </div>
+            <div class="feature-card-body flex-col justify-between">
+              <span class="feature-card-desc">
+                “我已出舱，感觉良好！”这句铿锵有力的话语，曾让无数国人热血沸腾。</span>
+              <span class="feature-card-date">2026-05-18</span>
+            </div>
+          </a>
+        </div>
+        <img
+          class="content-image-36"
+          referrerpolicy="no-referrer"
+          src="./images/index/index-content-image-36.png"
+        />
+        <img
+          class="content-image-37"
+          referrerpolicy="no-referrer"
+          src="./images/index/index-content-image-37.png"
+        />
+        <div class="section-tab-bar flex-row">
+          <div class="section-tab-group section-tab-group-left flex-row">
+            <div class="section-tab-button is-active" data-tab-group="left">
+              <span class="section-tab-label">通知公告</span>
+            </div>
+            <div class="section-tab-button" data-tab-group="left">
+              <span class="section-tab-label">活动报道</span>
+            </div>
+            <div class="section-tab-button" data-tab-group="left">
+              <span class="section-tab-label">工作简报</span>
+            </div>
+          </div>
+          <div class="section-tab-group section-tab-group-right flex-row">
+            <div class="section-tab-button is-active" data-tab-group="right">
+              <span class="section-tab-label">协会章程</span>
+            </div>
+            <div class="section-tab-button" data-tab-group="right">
+              <span class="section-tab-label">管理办法</span>
+            </div>
+            <div class="section-tab-button" data-tab-group="right">
+              <span class="section-tab-label">相关制度</span>
+            </div>
+          </div>
+        </div>
+        <div class="news-section flex-row justify-between">
+          <div class="news-panel flex-col">
+            <div class="card-summary card-summary-item card-summary-item-top flex-row">
+              <div class="card-summary-date flex-col justify-between">
+                <span class="card-summary-day">18</span>
+                <span class="card-summary-month">2026-05</span>
+              </div>
+              <img
+                class="card-summary-divider"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-image-4.png"
+              />
+              <div class="card-summary-copy flex-col justify-between">
+                <a class="card-summary-title card-summary-link" href="./news-detail.html">
+                  热烈欢迎安徽清研智能科技有限公司徐艳环加入本协会</a>
+                <a class="card-summary-desc card-summary-link" href="./news-detail.html">
+                  热烈欢迎安徽清研智能科技有限公司徐艳环加入本协会，为协会理事单位。</a>
+              </div>
+            </div>
+            <div class="card-summary card-summary-item card-summary-item-bottom flex-row">
+              <div class="card-summary-date flex-col justify-between">
+                <span class="card-summary-day">18</span>
+                <span class="card-summary-month">2026-05</span>
+              </div>
+              <img
+                class="card-summary-divider"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-image-5.png"
+              />
+              <div class="card-summary-copy flex-col justify-between">
+                <a class="card-summary-title card-summary-link" href="./news-detail.html">
+                  热烈欢迎安徽清研智能科技有限公司徐艳环加入本协会</a>
+                <a class="card-summary-desc card-summary-link" href="./news-detail.html">
+                  热烈欢迎安徽清研智能科技有限公司徐艳环加入本协会，为协会理事单位。</a>
+              </div>
+            </div>
+            <a class="news-list-item news-list-item-first flex-row justify-between" href="./news-detail.html">
+              <div class="news-list-main flex-row justify-between">
+                <img
+                  class="news-list-icon news-list-icon-wide"
+                  referrerpolicy="no-referrer"
+                  src="./images/index/index-icon-thumb-31.png"
+                />
+                <span class="news-list-text">
+                  热烈欢迎安徽赛莱电气科技有限公司董事长王涛同志加入本协会</span>
+              </div>
+              <span class="news-list-date">2026-05-18</span>
+            </a>
+            <a class="news-list-item flex-row justify-between" href="./news-detail.html">
+              <div class="news-list-main flex-row justify-between">
+                <img
+                  class="news-list-icon"
+                  referrerpolicy="no-referrer"
+                  src="./images/index/index-icon-thumb-4.png"
+                />
+                <span class="news-list-text">
+                  热烈欢迎安徽赛莱电气科技有限公司董事长王涛同志加入本协会</span>
+              </div>
+              <span class="news-list-date">2026-05-18</span>
+            </a>
+            <a class="news-list-item flex-row justify-between" href="./news-detail.html">
+              <div class="news-list-main flex-row justify-between">
+                <img
+                  class="news-list-icon"
+                  referrerpolicy="no-referrer"
+                  src="./images/index/index-icon-thumb-5.png"
+                />
+                <span class="news-list-text">
+                  热烈欢迎安徽赛莱电气科技有限公司董事长王涛同志加入本协会</span>
+              </div>
+              <span class="news-list-date">2026-05-18</span>
+            </a>
+            <a class="news-list-item flex-row justify-between" href="./news-detail.html">
+              <div class="news-list-main flex-row justify-between">
+                <img
+                  class="news-list-icon"
+                  referrerpolicy="no-referrer"
+                  src="./images/index/index-icon-thumb-6.png"
+                />
+                <span class="news-list-text">
+                  热烈欢迎安徽赛莱电气科技有限公司董事长王涛同志加入本协会</span>
+              </div>
+              <span class="news-list-date">2026-05-18</span>
+            </a>
+            <a class="news-list-item news-list-item-last flex-row justify-between" href="./news-detail.html">
+              <div class="news-list-main flex-row justify-between">
+                <img
+                  class="news-list-icon"
+                  referrerpolicy="no-referrer"
+                  src="./images/index/index-icon-thumb-7.png"
+                />
+                <span class="news-list-text">
+                  热烈欢迎安徽赛莱电气科技有限公司董事长王涛同志加入本协会</span>
+              </div>
+              <span class="news-list-date">2026-05-18</span>
+            </a>
+          </div>
+          <div class="news-panel flex-col">
+            <div class="card-summary card-summary-item card-summary-item-top flex-row">
+              <div class="card-summary-date flex-col justify-between">
+                <span class="card-summary-day">18</span>
+                <span class="card-summary-month">2026-05</span> 
+              </div>
+              <img
+                class="card-summary-divider"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-image-6.png"
+              />
+              <div class="card-summary-copy flex-col justify-between">
+                <a class="card-summary-title card-summary-link" href="./news-detail.html">
+                  热烈欢迎安徽清研智能科技有限公司徐艳环加入本协会</a>
+                <a class="card-summary-desc card-summary-link" href="./news-detail.html">
+                  热烈欢迎安徽清研智能科技有限公司徐艳环加入本协会，为协会理事单位。</a>
+              </div>
+            </div>
+            <div class="card-summary card-summary-item card-summary-item-bottom flex-row">
+              <div class="card-summary-date flex-col justify-between">
+                <span class="card-summary-day">18</span>
+                <span class="card-summary-month">2026-05</span>
+              </div>
+              <img
+                class="card-summary-divider"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-image-7.png"
+              />
+              <div class="card-summary-copy flex-col justify-between">
+                <a class="card-summary-title card-summary-link" href="./news-detail.html">
+                  热烈欢迎安徽清研智能科技有限公司徐艳环加入本协会</a>
+                <a class="card-summary-desc card-summary-link" href="./news-detail.html">
+                  热烈欢迎安徽清研智能科技有限公司徐艳环加入本协会，为协会理事单位。</a>
+              </div>
+            </div>
+            <a class="news-list-item news-list-item-first flex-row justify-between" href="./news-detail.html">
+              <div class="news-list-main flex-row justify-between">
+                <img
+                  class="news-list-icon"
+                  referrerpolicy="no-referrer"
+                  src="./images/index/index-icon-thumb-8.png"
+                />
+                <span class="news-list-text">
+                  热烈欢迎安徽赛莱电气科技有限公司董事长王涛同志加入本协会</span>
+              </div>
+              <span class="news-list-date">2026-05-18</span>
+            </a>
+            <a class="news-list-item flex-row justify-between" href="./news-detail.html">
+              <div class="news-list-main flex-row justify-between">
+                <img
+                  class="news-list-icon"
+                  referrerpolicy="no-referrer"
+                  src="./images/index/index-icon-thumb-9.png"
+                />
+                <span class="news-list-text">
+                  热烈欢迎安徽赛莱电气科技有限公司董事长王涛同志加入本协会</span>
+              </div>
+              <span class="news-list-date">2026-05-18</span>
+            </a>
+            <a class="news-list-item flex-row justify-between" href="./news-detail.html">
+              <div class="news-list-main flex-row justify-between">
+                <img
+                  class="news-list-icon"
+                  referrerpolicy="no-referrer"
+                  src="./images/index/index-icon-thumb-10.png"
+                />
+                <span class="news-list-text">
+                  热烈欢迎安徽赛莱电气科技有限公司董事长王涛同志加入本协会</span>
+              </div>
+              <span class="news-list-date">2026-05-18</span>
+            </a>
+            <a class="news-list-item flex-row justify-between" href="./news-detail.html">
+              <div class="news-list-main flex-row justify-between">
+                <img
+                  class="news-list-icon"
+                  referrerpolicy="no-referrer"
+                  src="./images/index/index-icon-thumb-11.png"
+                />
+                <span class="news-list-text">
+                  热烈欢迎安徽赛莱电气科技有限公司董事长王涛同志加入本协会</span>
+              </div>
+              <span class="news-list-date">2026-05-18</span>
+            </a>
+            <a class="news-list-item news-list-item-last flex-row justify-between" href="./news-detail.html">
+              <div class="news-list-main flex-row justify-between">
+                <img
+                  class="news-list-icon"
+                  referrerpolicy="no-referrer"
+                  src="./images/index/index-icon-thumb-12.png"
+                />
+                <span class="news-list-text">
+                  热烈欢迎安徽赛莱电气科技有限公司董事长王涛同志加入本协会</span>
+              </div>
+              <span class="news-list-date">2026-05-18</span>
+            </a>
+          </div>
+        </div>
+        <div class="content-section-14 flex-col">
+          <img
+            class="content-image-38"
+            referrerpolicy="no-referrer"
+            src="./images/index/index-content-image-38.png"
+          />
+          <div class="content-group-41 flex-row justify-between">
+            <div class="media-text-39 flex-row justify-between">
+              <img
+                class="status-label-6"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-status-label-6.png"
+              />
+              <span class="text-group-18">会员风采</span>
+            </div>
+            <div class="media-text-40 flex-row justify-between">
+              <img
+                class="content-image-39"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-image-39.png"
+              />
+              <span class="text-group-19">理事单位</span>
+            </div>
+          </div>
+          <div class="content-group-42 flex-row justify-between">
+            <div class="content-box-9 flex-col">
+              <div class="content-box-15 flex-row justify-between">
+                <a class="content-group-18 card-feature flex-col" href="./news-detail.html">
+                  <div class="media-text-41 flex-col justify-between">
+                    <img
+                      class="content-image-40"
+                      referrerpolicy="no-referrer"
+                      src="./images/index/index-content-image-40.png"
+                    />
+                    <span class="text-group-20 card-feature-title">
+                      中小供货企业精细化运营管理实战培训</span>
+                  </div>
+                  <div class="text-group-47 flex-col justify-between">
+                    <span class="text-paragraph-4 card-feature-desc">
+                      围绕库存管控、成本压缩、人员管理、流程优化展开授课，贴合供货商实际经营场景。</span>
+                    <span class="text-label-51 card-feature-date">2026-05-18</span>
+                  </div>
+                </a>
+                <a class="content-group-19 card-feature flex-col" href="./news-detail.html">
+                  <div class="media-text-42 flex-col justify-between">
+                    <img
+                      class="content-image-12"
+                      referrerpolicy="no-referrer"
+                      src="./images/index/index-content-image-12.png"
+                    />
+                    <span class="text-group-22 card-feature-title">
+                      中小供货企业精细化运营管理实战培训</span>
+                  </div>
+                  <div class="text-group-48 flex-col justify-between">
+                    <span class="text-paragraph-5 card-feature-desc">
+                      围绕库存管控、成本压缩、人员管理、流程优化展开授课，贴合供货商实际经营场景。</span>
+                    <span class="text-label-52 card-feature-date">2026-05-18</span>
+                  </div>
+                </a>
+              </div>
+              <a class="content-box-16 card-bullet-row flex-row" href="./news-detail.html">
+                  <div class="icon-thumb-32 card-bullet-dot flex-col"></div>
+                  <span class="text-label-53 card-bullet-text">
+                    热烈欢迎安徽赛莱电气科技有限公司董事长王涛同志加入本协会</span>
+                <span class="text-label-54 card-bullet-date">2026-05-18</span>
+              </a>
+              <a class="content-box-17 card-bullet-row flex-row" href="./news-detail.html">
+                <div class="layout-block-6 card-bullet-dot flex-col"></div>
+                <span class="text-label-55 card-bullet-text">
+                  热烈欢迎安徽赛莱电气科技有限公司董事长王涛同志加入本协会</span>
+                <span class="text-label-56 card-bullet-date">2026-05-18</span>
+              </a>
+              <a class="content-box-18 card-bullet-row flex-row" href="./news-detail.html">
+                <div class="layout-block-7 card-bullet-dot flex-col"></div>
+                <span class="text-label-57 card-bullet-text">
+                  热烈欢迎安徽赛莱电气科技有限公司董事长王涛同志加入本协会</span>
+                <span class="text-label-58 card-bullet-date">2026-05-18</span>
+              </a>
+            </div>
+            <div class="content-box-10 flex-col">
+              <div class="layout-block-22 flex-row justify-between">
+                <a class="content-group-23 card-feature flex-col" href="./news-detail.html">
+                  <div class="media-text-44 flex-col justify-between">
+                    <img
+                      class="content-image-13"
+                      referrerpolicy="no-referrer"
+                      src="./images/index/index-content-image-13.png"
+                    />
+                    <span class="text-group-24 card-feature-title">
+                      中小供货企业精细化运营管理实战培训</span>
+                  </div>
+                  <div class="text-group-49 flex-col justify-between">
+                    <span class="text-paragraph-6 card-feature-desc">
+                      围绕库存管控、成本压缩、人员管理、流程优化展开授课，贴合供货商实际经营场景。</span>
+                    <span class="text-label-59 card-feature-date">2026-05-18</span>
+                  </div>
+                </a>
+                <a class="content-group-24 card-feature flex-col" href="./news-detail.html">
+                  <div class="media-text-45 flex-col justify-between">
+                    <img
+                      class="content-image-14"
+                      referrerpolicy="no-referrer"
+                      src="./images/index/index-content-image-14.png"
+                    />
+                    <span class="text-group-26 card-feature-title">
+                      中小供货企业精细化运营管理实战培训</span>
+                  </div>
+                  <div class="text-group-50 flex-col justify-between">
+                    <span class="text-paragraph-7 card-feature-desc">
+                      围绕库存管控、成本压缩、人员管理、流程优化展开授课，贴合供货商实际经营场景。</span>
+                    <span class="text-label-60 card-feature-date">2026-05-18</span>
+                  </div>
+                </a>
+              </div>
+              <a class="layout-block-23 card-bullet-row flex-row" href="./news-detail.html">
+                <div class="content-section-7 card-bullet-dot flex-col"></div>
+                <span class="text-label-61 card-bullet-text">
+                  热烈欢迎安徽赛莱电气科技有限公司董事长王涛同志加入本协会</span>
+                <span class="text-label-62 card-bullet-date">2026-05-18</span>
+              </a>
+              <a class="layout-block-24 card-bullet-row flex-row" href="./news-detail.html">
+                <div class="layout-block-8 card-bullet-dot flex-col"></div>
+                <span class="text-label-63 card-bullet-text">
+                  热烈欢迎安徽赛莱电气科技有限公司董事长王涛同志加入本协会</span>
+                <span class="text-label-64 card-bullet-date">2026-05-18</span>
+              </a>
+              <a class="layout-block-25 card-bullet-row flex-row" href="./news-detail.html">
+                <div class="layout-block-9 card-bullet-dot flex-col"></div>
+                <span class="text-label-65 card-bullet-text">
+                  热烈欢迎安徽赛莱电气科技有限公司董事长王涛同志加入本协会</span>
+                <span class="text-label-66 card-bullet-date">2026-05-18</span>
+              </a>
+            </div>
+          </div>
+          <div class="content-group-43 brand-card-list">
+            <a class="brand-card-link" href="./showcase.html">
+              <img
+                class="brand-card-image"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-image-16.png"
+              />
+            </a>
+            <a class="brand-card-link" href="./showcase.html">
+              <img
+                class="brand-card-image"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-image-17.png"
+              />
+            </a>
+            <a class="brand-card-link" href="./showcase.html">
+              <img
+                class="brand-card-image"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-image-18.png"
+              />
+            </a>
+            <a class="brand-card-link" href="./showcase.html">
+              <img
+                class="brand-card-image"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-image-19.png"
+              />
+            </a>
+            <a class="brand-card-link" href="./showcase.html">
+              <img
+                class="brand-card-image"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-image-20.png"
+              />
+            </a>
+            <a class="brand-card-link" href="./showcase.html">
+              <img
+                class="brand-card-image"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-image-16.png"
+              />
+            </a>
+            <a class="brand-card-link" href="./showcase.html">
+              <img
+                class="brand-card-image"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-image-16.png"
+              />
+            </a>
+            <a class="brand-card-link" href="./showcase.html">
+              <img
+                class="brand-card-image"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-image-17.png"
+              />
+            </a>
+            <a class="brand-card-link" href="./showcase.html">
+              <img
+                class="brand-card-image"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-image-18.png"
+              />
+            </a>
+            <a class="brand-card-link" href="./showcase.html">
+              <img
+                class="brand-card-image"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-image-19.png"
+              />
+            </a>
+            <a class="brand-card-link" href="./showcase.html">
+              <img
+                class="brand-card-image"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-image-20.png"
+              />
+            </a>
+            <a class="brand-card-link" href="./showcase.html">
+              <img
+                class="brand-card-image"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-content-image-16.png"
+              />
+            </a>
+            
+          </div>
+        </div>
+        <div class="content-group-25 flex-col">
+          <div class="content-box-11 flex-col">
+            <div class="job-resource-grid">
+              <div class="job-resource-panel">
+                <div class="job-resource-heading">行业招聘</div>
+                <img
+                  class="job-resource-divider"
+                  referrerpolicy="no-referrer"
+                  src="./images/index/index-content-image-42.png"
+                />
+                <div class="job-resource-list">
+                  <a class="job-resource-item" href="./news-detail.html">
+                    <img class="job-resource-icon" referrerpolicy="no-referrer" src="./images/index/index-icon-thumb-13.png" />
+                    <span class="job-resource-text">热烈欢迎安徽信地物业管理有限公司总经理助理郑邦加入协会</span>
+                    <span class="job-resource-date">2026-05-18</span>
+                  </a>
+                  <a class="job-resource-item" href="./news-detail.html">
+                    <img class="job-resource-icon" referrerpolicy="no-referrer" src="./images/index/index-icon-thumb-15.png" />
+                    <span class="job-resource-text">热烈欢迎安徽信地物业管理有限公司总经理助理郑邦加入协会</span>
+                    <span class="job-resource-date">2026-05-18</span>
+                  </a>
+                  <a class="job-resource-item" href="./news-detail.html">
+                    <img class="job-resource-icon" referrerpolicy="no-referrer" src="./images/index/index-icon-thumb-17.png" />
+                    <span class="job-resource-text">热烈欢迎安徽信地物业管理有限公司总经理助理郑邦加入协会</span>
+                    <span class="job-resource-date">2026-05-18</span>
+                  </a>
+                  <a class="job-resource-item" href="./news-detail.html">
+                    <img class="job-resource-icon" referrerpolicy="no-referrer" src="./images/index/index-icon-thumb-19.png" />
+                    <span class="job-resource-text">热烈欢迎安徽信地物业管理有限公司总经理助理郑邦加入协会</span>
+                    <span class="job-resource-date">2026-05-18</span>
+                  </a>
+                  <a class="job-resource-item" href="./news-detail.html">
+                    <img class="job-resource-icon" referrerpolicy="no-referrer" src="./images/index/index-icon-thumb-21.png" />
+                    <span class="job-resource-text">热烈欢迎安徽信地物业管理有限公司总经理助理郑邦加入协会</span>
+                    <span class="job-resource-date">2026-05-18</span>
+                  </a>
+                  <a class="job-resource-item" href="./news-detail.html">
+                    <img class="job-resource-icon" referrerpolicy="no-referrer" src="./images/index/index-icon-thumb-23.png" />
+                    <span class="job-resource-text">热烈欢迎安徽信地物业管理有限公司总经理助理郑邦加入协会</span>
+                    <span class="job-resource-date">2026-05-18</span>
+                  </a>
+                </div>
+              </div>
+              <div class="job-resource-panel">
+                <div class="job-resource-heading">供需资源</div>
+                <img
+                  class="job-resource-divider"
+                  referrerpolicy="no-referrer"
+                  src="./images/index/index-content-image-22.png"
+                />
+                <div class="job-resource-list">
+                  <a class="job-resource-item" href="./news-detail.html">
+                    <img class="job-resource-icon" referrerpolicy="no-referrer" src="./images/index/index-icon-thumb-14.png" />
+                    <span class="job-resource-text">热烈欢迎安徽信地物业管理有限公司总经理助理郑邦加入协会</span>
+                    <span class="job-resource-date">2026-05-18</span>
+                  </a>
+                  <a class="job-resource-item" href="./news-detail.html">
+                    <img class="job-resource-icon" referrerpolicy="no-referrer" src="./images/index/index-icon-thumb-16.png" />
+                    <span class="job-resource-text">热烈欢迎安徽信地物业管理有限公司总经理助理郑邦加入协会</span>
+                    <span class="job-resource-date">2026-05-18</span>
+                  </a>
+                  <a class="job-resource-item" href="./news-detail.html">
+                    <img class="job-resource-icon" referrerpolicy="no-referrer" src="./images/index/index-icon-thumb-18.png" />
+                    <span class="job-resource-text">热烈欢迎安徽信地物业管理有限公司总经理助理郑邦加入协会</span>
+                    <span class="job-resource-date">2026-05-18</span>
+                  </a>
+                  <a class="job-resource-item" href="./news-detail.html">
+                    <img class="job-resource-icon" referrerpolicy="no-referrer" src="./images/index/index-icon-thumb-20.png" />
+                    <span class="job-resource-text">热烈欢迎安徽信地物业管理有限公司总经理助理郑邦加入协会</span>
+                    <span class="job-resource-date">2026-05-18</span>
+                  </a>
+                  <a class="job-resource-item" href="./news-detail.html">
+                    <img class="job-resource-icon" referrerpolicy="no-referrer" src="./images/index/index-icon-thumb-22.png" />
+                    <span class="job-resource-text">热烈欢迎安徽信地物业管理有限公司总经理助理郑邦加入协会</span>
+                    <span class="job-resource-date">2026-05-18</span>
+                  </a>
+                  <a class="job-resource-item" href="./news-detail.html">
+                    <img class="job-resource-icon" referrerpolicy="no-referrer" src="./images/index/index-icon-thumb-24.png" />
+                    <span class="job-resource-text">热烈欢迎安徽信地物业管理有限公司总经理助理郑邦加入协会</span>
+                    <span class="job-resource-date">2026-05-18</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="content-box-12 flex-col">
+            <span class="text-label-81">友情链接</span>
+            <img
+              class="content-image-43"
+              referrerpolicy="no-referrer"
+              src="./images/index/index-content-image-43.png"
+            />
+            <div class="friend-links">
+              <a class="friend-link" href="./news-detail.html">安徽省人民政府网</a>
+              <a class="friend-link" href="./news-detail.html">安徽省公安厅</a>
+              <a class="friend-link" href="./news-detail.html">安徽省民政厅</a>
+              <a class="friend-link" href="./news-detail.html">中国社会组织网</a>
+              <a class="friend-link" href="./news-detail.html">安徽省人民政府网</a>
+              <a class="friend-link" href="./news-detail.html">安徽省公安厅</a>
+              <a class="friend-link" href="./news-detail.html">安徽省民政厅</a>
+              <a class="friend-link" href="./news-detail.html">中国社会组织网</a>
+              <a class="friend-link" href="./news-detail.html">安徽省人民政府网</a>
+              <a class="friend-link" href="./news-detail.html">安徽省人民政府网</a>
+              <a class="friend-link" href="./news-detail.html">安徽省公安厅</a>
+              <a class="friend-link" href="./news-detail.html">安徽省民政厅</a>
+              <a class="friend-link" href="./news-detail.html">中国社会组织网</a>
+              <a class="friend-link" href="./news-detail.html">安徽省人民政府网</a>
+              <a class="friend-link" href="./news-detail.html">安徽省公安厅</a>
+              <a class="friend-link" href="./news-detail.html">安徽省民政厅</a>
+              <a class="friend-link" href="./news-detail.html">中国社会组织网</a>
+              <a class="friend-link" href="./news-detail.html">安徽省人民政府网</a>
+            </div>
+          </div>
+        </div>
+    
+      <div class="content-group-32 flex-col">
+        <div class="image-wrap-21 footer-top-row flex-row">
+          <a href="###" target="_blank" rel="noopener noreferrer"><img
+            class="content-image-44 footer-logo"
+            referrerpolicy="no-referrer"
+            src="./images/index/index-content-image-44.png"
+          /></a>
+          <div class="footer-social-list flex-row">
+            <div class="footer-social-item">
+              <div class="footer-social-qrcode">
+                <img
+                  class="footer-social-qrcode-image"
+                  referrerpolicy="no-referrer"
+                  src="./images/index/index-content-image-16.png"
+                />
+              </div>
+              <img
+                class="status-label-7 footer-social-icon"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-status-label-7.png"
+              />
+            </div>
+            <div class="footer-social-item">
+              <div class="footer-social-qrcode">
+                <img
+                  class="footer-social-qrcode-image"
+                  referrerpolicy="no-referrer"
+                  src="./images/index/index-content-image-16.png"
+                />
+              </div>
+              <img
+                class="status-label-8 footer-social-icon"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-status-label-8.png"
+              />
+            </div>
+            <div class="footer-social-item">
+              <div class="footer-social-qrcode">
+                <img
+                  class="footer-social-qrcode-image"
+                  referrerpolicy="no-referrer"
+                  src="./images/index/index-content-image-16.png"
+                />
+              </div>
+              <img
+                class="status-label-9 footer-social-icon"
+                referrerpolicy="no-referrer"
+                src="./images/index/index-status-label-9.png"
+              />
+            </div>
+          </div>
+        </div>
+        <div class="text-wrap-26 footer-contact-list flex-row justify-between">
+          <span class="text-label-91 footer-contact-item">电话：0551-62106888</span>
+          <span class="text-label-92 footer-contact-item">传真：0551-62106888</span>
+          <span class="text-label-93 footer-contact-item">邮箱：ahsghsxh&#64;163.com</span>
+          <span class="text-label-94 footer-contact-item">
+            地址：安徽省合肥市铜陵北路安徽大市场六区信地物业三楼
+          </span>
+        </div>
+        <img
+          class="content-image-32"
+          referrerpolicy="no-referrer"
+          src="./images/index/index-content-image-32.png"
+        />
+        <div class="text-label-95 footer-meta-row">
+          <span class="footer-meta-item">版权所有：Copyright @2010 安徽省供货商协会</span>
+          <a class="footer-meta-item footer-meta-link" href="">备案号：皖ICP备19020090号-1</a>
+        </div>
+      </div>
+    </div>
+    <script src="./js/jquery-1.8.3.min.js"></script>
+    <script src="./js/swiper-bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+  </body>
+</html>
